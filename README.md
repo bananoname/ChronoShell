@@ -38,7 +38,7 @@ Your mission is to:
 
 1. **Clone this repo**:
    ```bash
-   git clone https://github.com/yourname/ChronoShell.git
+   git clone https://github.com/bananoname/ChronoShell.git
    cd ChronoShell
    ```
 
